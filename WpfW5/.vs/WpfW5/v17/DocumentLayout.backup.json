@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{845265F4-7F05-4BAE-BFEB-620D53C3E836}|WpfW5\\WpfW5.csproj|z:\\khloud.sheaha\\wheeler\\desktop\\wpfw5\\wpfw5\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{845265F4-7F05-4BAE-BFEB-620D53C3E836}|WpfW5\\WpfW5.csproj|solutionrelative:wpfw5\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845265F4-7F05-4BAE-BFEB-620D53C3E836}|WpfW5\\WpfW5.csproj|z:\\khloud.sheaha\\wheeler\\desktop\\wpfw5\\wpfw5\\account.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845265F4-7F05-4BAE-BFEB-620D53C3E836}|WpfW5\\WpfW5.csproj|solutionrelative:wpfw5\\account.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845265F4-7F05-4BAE-BFEB-620D53C3E836}|WpfW5\\WpfW5.csproj|z:\\khloud.sheaha\\wheeler\\desktop\\wpfw5\\wpfw5\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845265F4-7F05-4BAE-BFEB-620D53C3E836}|WpfW5\\WpfW5.csproj|solutionrelative:wpfw5\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845265F4-7F05-4BAE-BFEB-620D53C3E836}|WpfW5\\WpfW5.csproj|z:\\khloud.sheaha\\wheeler\\desktop\\wpfw5\\wpfw5\\account.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{845265F4-7F05-4BAE-BFEB-620D53C3E836}|WpfW5\\WpfW5.csproj|solutionrelative:wpfw5\\account.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Account.xaml",
+              "DocumentMoniker": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\WpfW5\\Account.xaml",
+              "RelativeDocumentMoniker": "WpfW5\\Account.xaml",
+              "ToolTip": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\WpfW5\\Account.xaml",
+              "RelativeToolTip": "WpfW5\\Account.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-01T10:38:35.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\WpfW5\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfW5\\MainWindow.xaml.cs",
+              "ToolTip": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\WpfW5\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfW5\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T10:29:39.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\WpfW5\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfW5\\MainWindow.xaml",
+              "ToolTip": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\WpfW5\\MainWindow.xaml",
+              "RelativeToolTip": "WpfW5\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-01T10:29:41.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Account.xaml.cs",
+              "DocumentMoniker": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\WpfW5\\Account.xaml.cs",
+              "RelativeDocumentMoniker": "WpfW5\\Account.xaml.cs",
+              "ToolTip": "Z:\\khloud.sheaha\\Wheeler\\Desktop\\WpfW5\\WpfW5\\Account.xaml.cs",
+              "RelativeToolTip": "WpfW5\\Account.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T10:47:57.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
